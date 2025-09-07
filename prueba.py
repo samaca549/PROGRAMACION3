@@ -40,6 +40,7 @@ class gato:
         return gato(nombre, color, edad, genero)
     def maullar(self):
         return f"el gato {self.nombre} esta maullando"
+    
 gato1=gato.menu()
 print(gato1.maullar())
 
